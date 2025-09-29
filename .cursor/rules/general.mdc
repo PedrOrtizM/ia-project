@@ -1,0 +1,32 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+
+
+# Ionic Angular Project with Tailwind
+
+**Description:** Ionic + Angular project targeting Web, Android, and iOS. Do not use Ionic UI components, only the runtime.
+
+
+## Rules
+- This project uses Angular inside Ionic, but Ionic UI components (`ion-button`, `ion-card`, `ion-input`, etc.) must not be used.  
+- Always use native Angular/HTML elements (`<button>`, `<input>`, `<div>`, etc.) instead of Ionic components.    
+- Ensure the application is responsive and works well across Web, Android, and iOS.  
+- Follow Angular best practices: keep logic in services, organize modules properly, and create reusable, decoupled components.  
+- Use **semantic HTML** elements (e.g. `<button>` instead of clickable `<div>`).  
+- Provide **aria-labels**, `role`, or `alt` attributes where needed (e.g. images, icons, custom controls).  
+- Ensure all form inputs have associated `<label>` elements or `aria-label`.  
+- Use keyboard-accessible elements:  
+  - Clickable items must be focusable (`tabindex="0"` if not naturally focusable).  
+  - Support keyboard events (`Enter`, `Space`) when overriding native behavior.  
+- Maintain sufficient **color contrast** in text and backgrounds.  
+- Use **responsive design** with Tailwind utilities to ensure accessibility across devices.  
+- Prefer relative units (`rem`, `em`, `%`) instead of fixed pixels for scalable text.  
+- **Methods and properties must always include explicit accessibility (`public`, `private`, `protected`)**.  
+- **All methods must be explicitly typed**, including their return type (e.g. `public save(): void`).
+- For programming, in English. For everything visible to the user, use Spanish.
+- use the new angular syntax, for example: instead of *ngIf use @If block and all the new features.
+-  Angular lifecycle methods that are not used, do not create them.
+- Don't create SVG files directly in the HTML, but in separate files.

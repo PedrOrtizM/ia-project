@@ -1,0 +1,14 @@
+---
+alwaysApply: false
+description: Angular components
+---
+- All components must be Angular standalone components (`standalone: true`) and not part of NgModules.  
+- Use Angular **signals** when state management inside a component benefits from reactive updates. Prefer signals over RxJS subjects/behaviors for local state.  
+- Follow Angular best practices: keep components small, focused, and reusable (single responsibility principle).  
+- Use `@Input()` for inputs and `@Output()` with `EventEmitter` for outputs, unless signals are more appropriate. Properties must use **camelCase naming** (e.g. `userId`, `isActive`) 
+- `@Output()` events must use the prefix **on** followed by PascalCase (e.g. `onSave`, `onValueChange`).  
+- Business logic must live in services, not in components. Inject services when needed.  
+- HTML templates should be semantic and accessible (use `aria-` attributes when appropriate).  
+- Always ensure responsiveness. 
+- If it's a button, input, or any other element that can be part of a form, implement the control value accessor interface so the component can be used in a reactive form.
+ 

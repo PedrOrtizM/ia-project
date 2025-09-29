@@ -1,0 +1,23 @@
+<div class="relative bg-white rounded-[12px] p-[25px] h-[142px] w-full">
+  <div aria-hidden="true" class="absolute inset-0 rounded-[12px] border border-gray-300 shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_0px_rgba(0,0,0,0.06)]"></div>
+
+  <div class="relative flex items-start justify-between w-full">
+    <!-- Info -->
+    <div class="flex flex-col gap-4 items-start justify-start leading-none">
+      <div class="flex flex-col text-text-primary">
+        <div class="text-figma-tracking">{{ title }}</div>
+        <div class="text-metric-large" [ngClass]="getValueColorClass()">{{ value }}</div>
+      </div>
+      @if (trendText) {
+        <div class="text-indicator-positive" [ngClass]="getTrendColorClass()">
+          {{ trendText }}
+        </div>
+      }
+    </div>
+
+    <!-- Icon -->
+    <div class="rounded-[8px] p-3 w-12 h-12 flex items-center justify-center" [ngClass]="getIconBgClass()" aria-hidden="true">
+      <img [src]="getIconSrc()" alt="" class="w-6 h-6" />
+    </div>
+  </div>
+</div>

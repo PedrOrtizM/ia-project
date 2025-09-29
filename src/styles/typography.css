@@ -1,0 +1,164 @@
+/* Sistema de Tipografía basado en análisis de Figma */
+
+/* ===== FUENTES ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* ===== CLASES DE TIPOGRAFÍA ESPECÍFICAS ===== */
+
+/* Títulos principales - 24px, Semi Bold, Inter */
+.text-heading-primary {
+  @apply text-2xl font-semibold text-text-primary leading-figma-extra;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Subtítulos - 18px, Medium, Inter */
+.text-heading-secondary {
+  @apply text-lg font-medium text-text-primary leading-figma-loose;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Texto de cuerpo principal - 16px, Regular, Inter */
+.text-body-primary {
+  @apply text-base font-normal text-text-primary leading-figma-relaxed;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Texto secundario - 14px, Regular, Inter */
+.text-body-secondary {
+  @apply text-sm font-normal text-text-primary leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Etiquetas y texto enfatizado - 14px, Medium, Inter */
+.text-label {
+  @apply text-sm font-medium text-text-primary leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Números destacados - 36px, Bold, Inter */
+.text-metric-large {
+  @apply text-4xl font-bold text-text-primary leading-tight;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Texto con tracking específico de Figma - 14px, Medium, Roboto */
+.text-figma-tracking {
+  @apply text-sm font-medium text-text-primary leading-figma-normal;
+  font-family: 'Roboto', sans-serif;
+  letter-spacing: 0.25px;
+}
+
+/* Indicadores positivos - 14px, Medium, Emerald */
+.text-indicator-positive {
+  @apply text-sm font-medium text-emerald-600 leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Indicadores negativos - 14px, Medium, Red */
+.text-indicator-negative {
+  @apply text-sm font-medium text-red-600 leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Texto muted/deshabilitado */
+.text-muted {
+  @apply text-sm font-normal text-text-muted leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== CLASES UTILITARIAS ESPECÍFICAS ===== */
+
+/* Para títulos de sección en móvil */
+.text-section-title-mobile {
+  @apply text-lg font-medium text-text-primary leading-figma-loose;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Para descripciones en móvil */
+.text-description-mobile {
+  @apply text-sm font-normal text-text-primary leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Para botones */
+.text-button {
+  @apply text-sm font-medium text-text-primary leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Para formularios */
+.text-form-label {
+  @apply text-sm font-medium text-text-primary leading-figma-normal;
+  font-family: 'Inter', sans-serif;
+}
+
+.text-form-input {
+  @apply text-base font-normal text-text-primary leading-figma-relaxed;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== RESPONSIVE TYPOGRAPHY ===== */
+
+/* Ajustes para diferentes tamaños de pantalla */
+@media (max-width: 640px) {
+  .text-heading-primary {
+    @apply text-xl; /* 20px en móvil */
+  }
+  
+  .text-heading-secondary {
+    @apply text-base; /* 16px en móvil */
+  }
+  
+  .text-metric-large {
+    @apply text-3xl; /* 30px en móvil */
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-heading-primary {
+    @apply text-2xl; /* 24px en desktop */
+  }
+  
+  .text-heading-secondary {
+    @apply text-lg; /* 18px en desktop */
+  }
+  
+  .text-metric-large {
+    @apply text-4xl; /* 36px en desktop */
+  }
+}
+
+/* ===== CLASES DE UTILIDAD ADICIONALES ===== */
+
+/* Para texto que no debe romper líneas */
+.text-nowrap {
+  white-space: nowrap;
+}
+
+/* Para texto centrado */
+.text-center {
+  text-align: center;
+}
+
+/* Para texto truncado con ellipsis */
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Para texto con múltiples líneas truncado */
+.text-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.text-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

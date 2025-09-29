@@ -1,0 +1,81 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-100 p-7">
+  <div class="max-w-[448px] min-w-[300px] w-full bg-white rounded-2xl p-6 max-h-[711px] min-h-[476px]">
+    <!-- Logo and Company Info -->
+    <div class="flex flex-col items-center gap-[25px] w-[227px] mx-auto">
+      <div class="bg-primary-800 rounded-xl p-4 w-16 h-16 flex items-center justify-center">
+        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="flex flex-col items-center gap-2 text-center">
+        <h1 class="text-xs font-bold text-text-primary tracking-wider">
+          Minera Los Andes
+        </h1>
+        <p class="text-body-secondary">
+          Sistema de Gestión de Turnos
+        </p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="flex flex-col gap-6 w-full">
+      <form class="flex flex-col gap-6 py-6" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <!-- Usuario Field -->
+      <app-input
+        label="Usuario"
+        name="username"
+        id="username"
+        type="text"
+        autocomplete="username"
+        [required]="true"
+        [errorMessage]="getFieldError('username')"
+        placeholder="Ingrese su usuario"
+        formControlName="username"
+      />
+
+      <!-- Contraseña Field -->
+      <app-input
+        label="Contraseña"
+        name="password"
+        id="password"
+        type="password"
+        autocomplete="current-password"
+        [required]="true"
+        [errorMessage]="getFieldError('password')"
+        placeholder="Ingrese su contraseña"
+        formControlName="password"
+      />
+
+      <!-- Remember Session -->
+      <app-checkbox
+        id="remember-session"
+        name="remember-session"
+        label="Recordar sesión"
+        formControlName="rememberSession"
+      />
+
+        <!-- Submit Button Section -->
+        <div class="flex flex-col gap-2 py-6">
+          <app-button type="submit" [loading]="isLoading" [disabled]="isLoading" label="Iniciar Sesión" />
+
+          <!-- Forgot Password Link -->
+          <div class="text-center">
+            <button
+              type="button"
+              class="text-body-secondary text-primary-800 hover:text-primary-900 focus:outline-none focus:underline"
+            >
+              ¿Olvidaste contraseña?
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-center">
+      <p class="text-xs text-text-primary leading-[15px]">
+        © 2024 Minera Los Andes. Todos los derechos reservados.
+      </p>
+    </div>
+  </div>
+</div>
